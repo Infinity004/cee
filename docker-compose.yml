@@ -1,0 +1,16 @@
+services:
+  cee_test:
+    build: .
+    container_name: cee_test
+    ports:
+      - "2358:2358"
+    cap_add:
+      - SYS_ADMIN
+      - NET_ADMIN
+      - SYS_PTRACE
+    security_opt:
+      - seccomp=unconfined
+      - apparmor=unconfined
+    tty: true
+    stdin_open: true
+

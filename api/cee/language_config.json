@@ -1,0 +1,34 @@
+[
+    {
+        "name": "C",
+        "language_id": 1,
+        "source_file": "main.c",
+        "language_folder": null,
+        "compile_cmd": "gcc main.c -o main",
+        "run_cmd": "./main"
+    },
+    {
+        "name": "Java",
+        "language_id": 2,
+        "source_file": "Main.java",
+        "language_folder": null,
+        "compile_cmd": "javac Main.java",
+        "run_cmd": "java Main"
+    },
+    {
+        "name": "Python",
+        "language_id": 3,
+        "source_file": "main.py",
+        "language_folder": null,
+        "compile_cmd": null,
+        "run_cmd": "python3 main.py"
+    },
+    {
+        "name": "Python2.7",
+        "language_id": 4,
+        "source_file": "main.py",
+        "language_folder": "/api/softwares/python27/Python-2.7.18/build",
+        "compile_cmd": null,
+        "run_cmd": "/api/softwares/python27/Python-2.7.18/build/bin/python2.7 main.py"
+    }
+]
